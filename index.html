@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Quote Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <div id="wrapper">
+    <div id="quote-box">
+      <div class="quote-text">
+        <i class="fa fa-quote-left"></i>
+        <span id="text">Loading...</span>
+      </div>
+      <div class="quote-author">
+        - <span id="author">Loading...</span>
+      </div>
+      <div class="buttons">
+        <div class="social-buttons">
+          <a class="button" id="tweet-quote" title="Tweet this quote!" target="_top" href="https://twitter.com/intent/tweet?hashtags=quotes&amp;related=freecodecamp&amp;text=%22Loading...%22%20Loading...">
+            <i class="fa fa-twitter"></i>
+          </a>
+          <a class="button" id="tumblr-quote" title="Post this quote on tumblr!" target="_blank" href="https://www.tumblr.com/widgets/share/tool?posttype=quote&amp;tags=quotes,freecodecamp&amp;caption=Loading...&amp;content=Loading...">
+            <i class="fa fa-tumblr"></i>
+          </a>
+        </div>
+        <button class="button" id="new-quote">New quote</button>
+      </div>
+    </div>
+    <div class="footer">by <a href="https://github.com/Lilqee29">Qoyum</a></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
